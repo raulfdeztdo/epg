@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:10:04.430Z",
+  "generatedAt": "2026-12-01T20:39:50.828Z",
   "groups": [
     {
       "name": "ENTRETENIMIENTO",
@@ -25,6 +25,7 @@
         "Somos.es",
         "dwsp",
         "cansur",
+        "11045",
         "CanalPanda.es",
         "691",
         "casman",
@@ -110,7 +111,9 @@
         "mindi",
         "mclas",
         "CanalPanda.es",
-        "mellav"
+        "veo7",
+        "mellav",
+        "11182"
       ]
     },
     {
@@ -140,6 +143,7 @@
     {
       "name": "MUSICA",
       "channels": [
+        "11119",
         "mezzli",
         "classd",
         "7tvmur",
@@ -155,7 +159,15 @@
         "chap1",
         "chap2",
         "chap3",
-        "chap4"
+        "chap4",
+        "chap5",
+        "chap6",
+        "chap7",
+        "chap8",
+        "chap9",
+        "chap10",
+        "chap11",
+        "chap12"
       ]
     },
     {
@@ -167,7 +179,10 @@
         "dazn4",
         "daznli",
         "daznl2",
-        "mvf1"
+        "mvf1",
+        "dazmot",
+        "dazb2",
+        "dazb3"
       ]
     },
     {
@@ -183,10 +198,11 @@
         "usop11",
         "multi8",
         "multi6",
-        "chap1",
-        "chap2",
-        "chap3",
-        "chap4"
+        "mbalct",
+        "mbalc2",
+        "mbalc3",
+        "mbalc4",
+        "mbalc5"
       ]
     },
     {
@@ -206,6 +222,9 @@
     "656": "https://lo1.in/sp/CAZAVISION.png",
     "691": "https://lo1.in/sp/AMC Crime.png",
     "2065": "https://lo1.in/sp/7 HD.png",
+    "11045": "https://lo1.in/sp/AMCc.png",
+    "11119": "https://lo1.in/sp/Sol Musica.png",
+    "11182": "https://lo1.in/sp/sp.png",
     "AMC.es": "https://lo1.in/sp/AMCc.png",
     "axn": "https://lo1.in/sp/AXN VOS.png",
     "set": "https://lo1.in/sp/axnwhi.png",
@@ -288,6 +307,7 @@
     "mhits": "https://lo1.in/sp/mserhd.png",
     "mindi": "https://lo1.in/sp/sp.png",
     "mclas": "https://lo1.in/sp/mvistcla.png",
+    "veo7": "https://lo1.in/sp/sp.png",
     "mellav": "https://lo1.in/sp/M+ ELLAS FHD.png",
     "esp": "https://lo1.in/sp/EUROSPORT 1.png",
     "esp2": "https://lo1.in/sp/erosp2.png",
@@ -300,7 +320,7 @@
     "tdep": "https://lo1.in/sp/teledepo.png",
     "nick": "https://lo1.in/sp/nicko.png",
     "nickjr": "https://lo1.in/fr/nkldnjunn.png",
-    "playdc": "https://lo1.in/fr/Disney  HD.png",
+    "playdc": "https://lo1.in/fr/dischaa.png",
     "baby": "https://lo1.in/fr/BABY TV HEVC.png",
     "boing": "https://lo1.in/sp/boing.png",
     "mezzli": "https://lo1.in/sp/MEZZO LIVE.png",
@@ -314,6 +334,14 @@
     "chap2": "https://lo1.in/sp/mvstcamp.png",
     "chap3": "https://lo1.in/sp/mvstcamp.png",
     "chap4": "https://lo1.in/sp/mvstcamp.png",
+    "chap5": "https://lo1.in/sp/mvstcamp.png",
+    "chap6": "https://lo1.in/sp/mvstcamp.png",
+    "chap7": "https://lo1.in/sp/mvstcamp.png",
+    "chap8": "https://lo1.in/sp/M+ LALIGATV BAR.png",
+    "chap9": "https://lo1.in/sp/mvstcamp.png",
+    "chap10": "https://lo1.in/sp/mvstcamp.png",
+    "chap11": "https://lo1.in/sp/mvstcamp.png",
+    "chap12": "https://lo1.in/sp/mvstcamp.png",
     "m1sd": "https://lo1.in/sp/dazn1.png",
     "m2sd": "https://lo1.in/sp/dazn1.png",
     "dazn3": "https://lo1.in/sp/DAZN 3 ESPAÑA.png",
@@ -321,6 +349,9 @@
     "daznli": "https://lo1.in/sp/dazn1.png",
     "daznl2": "https://lo1.in/sp/dazn1.png",
     "mvf1": "https://lo1.in/sp/dazn1.png",
+    "dazmot": "https://lo1.in/ca/dzncaleo.png",
+    "dazb2": "https://lo1.in/ca/dzncaleo.png",
+    "dazb3": "https://lo1.in/ca/dzncaleo.png",
     "golf+": "https://lo1.in/sp/mvstgolf.png",
     "golf2": "https://lo1.in/sp/mvstgolf.png",
     "cpdep": "https://lo1.in/sp/mdepor1hd.png",
@@ -330,6 +361,11 @@
     "usop11": "https://lo1.in/sp/mvstlg8.png",
     "multi8": "https://lo1.in/sp/mdepor1hd.png",
     "multi6": "https://lo1.in/sp/mdepor1hd.png",
+    "mbalct": "https://lo1.in/sp/m+.png",
+    "mbalc2": "https://lo1.in/sp/m+.png",
+    "mbalc3": "https://lo1.in/sp/m+.png",
+    "mbalc4": "https://lo1.in/sp/m+.png",
+    "mbalc5": "https://lo1.in/sp/m+.png",
     "mliga": "https://lo1.in/sp/M+ LALIGA 3.png",
     "mlig1": "https://lo1.in/sp/mvstlg2.png",
     "mlig2": "https://lo1.in/sp/mvstlg4.png",
