@@ -160,27 +160,30 @@
     <channel site="movistarplus.es" lang="es" xmltv_id="" site_id="usop11">M+ Deportes 5</channel>
     <channel site="movistarplus.es" lang="es" xmltv_id="" site_id="vamosd">M+ Vamos</channel>
     <channel site="movistarplus.es" lang="es" xmltv_id="" site_id="vh1">MTV 00s</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="CanalHollywood.es" site_id="61">Hollywood</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="CanalCocina.es" site_id="183">Canal Cocina</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="AMC.es" site_id="481">AMC</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="" site_id="492">AMC Break</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="" site_id="691">AMC Crime</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="CanalHollywood.es" site_id="11010">Hollywood</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="CanalCocina.es" site_id="11020">Canal Cocina</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="AMC.es" site_id="11011">AMC</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="492" site_id="11009">AMC Break</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="691" site_id="11042">AMC Crime</channel>
     <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="SolMusica.es" site_id="171">Buen viaje</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="Dark.es" site_id="920">Dark</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Dark.es" site_id="11053">Dark</channel>
     <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="Decasa.es" site_id="572">Decasa</channel>
     <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="CanalPanda.es" site_id="698">En familia</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="Historia.es" site_id="148">Historia</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Historia.es" site_id="11019">Historia</channel>
     <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="" site_id="705">MTV 80s</channel>
     <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="MTVHitsEurope.uk" site_id="161">MTV Hits</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="Odisea.es" site_id="135">Odisea</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="Somos.es" site_id="501">Somos</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="SundanceTV.es" site_id="699">Sundance Channel</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="XTRM.es" site_id="68">XTRM</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="" site_id="656">Cazavisión</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Odisea.es" site_id="11018">Odisea</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="Somos.es" site_id="11029">Somos</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="SundanceTV.es" site_id="11052">Sundance Channel</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="XTRM.es" site_id="12057">XTRM</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="656" site_id="1033">Cazavisión</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="" site_id="11045">AMC Selekt TV</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="" site_id="11119">Sol Música</channel>
+    <channel site="orangetv.orange.es" lang="es" xmltv_id="" site_id="11182">RunTime Familia</channel>
     <channel site="orangetv.orange.es" lang="es" xmltv_id="BomCine.es" site_id="11174">Bom Cine</channel>
     <channel site="orangetv.orange.es" lang="es" xmltv_id="BetisTV.es" site_id="1019">Betis TV</channel>
     <channel site="orangetv.orange.es" lang="es" xmltv_id="CanalSur.es" site_id="1035">Canal Sur</channel>
     <channel site="orangetv.orange.es" lang="es" xmltv_id="CanalSur2.es" site_id="2022">CanalSur 2</channel>
-    <channel site="programacion-tv.elpais.com" lang="es" xmltv_id="CanalSurAndalucia.es" site_id="31">Canal Sur Andalucía</channel>
+    <channel site="movistarplus.es" lang="es" xmltv_id="CanalSurAndalucia.es" site_id="antv">Canal Sur Andalucía</channel>
     <channel site="orangetv.orange.es" lang="es" xmltv_id="" site_id="2065">7 TV Andalucia</channel>
 </channels>
