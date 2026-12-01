@@ -20,7 +20,7 @@ El proyecto incluye un dashboard web completo construido con React, TypeScript y
 | --- | --- |
 | **Dashboard** | Metricas clave: canales, programas, cobertura, desglose por fuente, top categorias, densidad horaria |
 | **Guia TV** | Parrilla tipo Movistar+ agrupada por categorias (grupos plegables, refresco cada 5 min) y timeline interactivo de 48h, con filtro por fuente, busqueda y detalle de cada programa |
-| **Canales** | Listado de los 183 canales agrupados por fuente, con busqueda e indicador de emision actual |
+| **Canales** | Listado de los 186 canales agrupados por fuente, con busqueda e indicador de emision actual |
 | **Info** | Fuentes de datos, horario de actualizacion, reproductores compatibles, enlaces utiles |
 
 La **Guia TV** abre por defecto en una parrilla al estilo Movistar+: una tarjeta por canal con logo, barra de progreso, programa en emision, episodio y horario. Los canales se agrupan y ordenan segun una lista M3U privada (ver [Lineup de la Guia TV](#lineup-de-la-guia-tv)):
@@ -35,9 +35,9 @@ El dashboard se despliega automaticamente en Netlify junto con el `lineup.json`,
 
 | Fuente | Canales | Metodo |
 | --- | --- | --- |
-| `movistarplus.es` | 160 | Scraping HTML |
-| `programacion-tv.elpais.com` | 17 | API JSON |
-| `orangetv.orange.es` | 6 | API JSON |
+| `movistarplus.es` | 161 | Scraping HTML |
+| `programacion-tv.elpais.com` | 5 | API JSON (sin datos desde el 28/11/2026) |
+| `orangetv.orange.es` | 20 | API JSON |
 
 > Los canales estan definidos en `sites/movistarplus.es/movistarplus.es.channels.xml`. Este fichero incluye canales de las 3 fuentes (cada canal tiene el atributo `site` indicando de donde se obtienen sus datos).
 
