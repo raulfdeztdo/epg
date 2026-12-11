@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:54:24.155Z",
+  "generatedAt": "2026-12-11T19:12:31.463Z",
   "groups": [
     {
       "name": "ENTRETENIMIENTO",
@@ -156,6 +156,10 @@
       "name": "LCAMPEONES",
       "channels": [
         "chapio",
+        "chap9",
+        "chap10",
+        "chap11",
+        "chap12",
         "chap1",
         "chap2",
         "chap3",
@@ -163,11 +167,7 @@
         "chap5",
         "chap6",
         "chap7",
-        "chap8",
-        "chap9",
-        "chap10",
-        "chap11",
-        "chap12"
+        "chap8"
       ]
     },
     {
@@ -329,6 +329,10 @@
     "mezzo": "https://lo1.in/sp/MEZZO.png",
     "13tv": "https://lo1.in/sp/TRECE.png",
     "chapio": "https://lo1.in/sp/mvstcamp.png",
+    "chap9": "https://lo1.in/sp/mvstcamp.png",
+    "chap10": "https://lo1.in/sp/mvstcamp.png",
+    "chap11": "https://lo1.in/sp/mvstcamp.png",
+    "chap12": "https://lo1.in/sp/mvstcamp.png",
     "chap1": "https://lo1.in/sp/mvstcamp.png",
     "chap2": "https://lo1.in/sp/mvstcamp.png",
     "chap3": "https://lo1.in/sp/mvstcamp.png",
@@ -337,10 +341,6 @@
     "chap6": "https://lo1.in/sp/mvstcamp.png",
     "chap7": "https://lo1.in/sp/mvstcamp.png",
     "chap8": "https://lo1.in/sp/M+ LALIGATV BAR.png",
-    "chap9": "https://lo1.in/sp/mvstcamp.png",
-    "chap10": "https://lo1.in/sp/mvstcamp.png",
-    "chap11": "https://lo1.in/sp/mvstcamp.png",
-    "chap12": "https://lo1.in/sp/mvstcamp.png",
     "m1sd": "https://lo1.in/sp/dazn1.png",
     "m2sd": "https://lo1.in/sp/dazn1.png",
     "dazn3": "https://lo1.in/sp/DAZN 3 ESPAÑA.png",
